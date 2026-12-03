@@ -52,6 +52,13 @@ h1{
     animation-delay:0.5s;
     animation-fill-mode:forwards;
 }
+#emphasize{
+    font-weight:bold;
+    text-decoration:underline;
+    text-decoration-color:#5b442d;
+    text-decoration-thickness:0.2rem;
+    text-underline-offset:0.3rem;
+}
 .photoarea{
     font-family: Georgia, 'Times New Roman', Times, serif;
     font-size:2rem;
